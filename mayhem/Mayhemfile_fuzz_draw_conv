@@ -1,0 +1,9 @@
+project: savantenvs/Arm-2D
+target: fuzz_draw_conv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_draw_conv/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_draw_conv
+    libfuzzer: true
+    timeout: 10
